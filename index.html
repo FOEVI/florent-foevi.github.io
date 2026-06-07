@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- [FIX #10] Content-Security-Policy : bloque les injections XSS externes -->
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self';
+                   script-src 'self' 'unsafe-inline';
+                   style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com;
+                   font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com;
+                   img-src 'self' data: https://api.qrserver.com;
+                   connect-src 'self';">
+    <title>FOEVI Sassou Florent | Étudiant Cybersécurité</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#">FOEVI</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#accueil" class="active">Accueil</a></li>
+                <li><a href="#parcours">Parcours</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger" role="button" aria-label="Menu" tabindex="0">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>FOEVI <span class="name-complete">Sassou Florent</span></h1>
+                    <span class="highlight">Étudiant Cybersécurité</span>
+                    <p>Je transforme vos idées en expériences digitales uniques et performantes. Votre sécurité est ma priorité.</p>
+                    <div class="hero-buttons">
+                        <a href="#projets" class="btn-primary">Voir mes projets</a>
+                        <a href="#contact" class="btn-secondary">Me contacter</a>
+                        <!-- [FIX #12] Style inline déplacé dans .btn-cv (style.css) -->
+                        <a href="Cv-ff.pdf" download class="btn-secondary btn-cv">📄 Télécharger mon CV</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <!-- [FIX #11] Dimensions explicites pour éviter le layout shift (CLS) -->
+                        <img src="photosite.jpeg" alt="Photo de FOEVI Sassou Florent" width="300" height="300">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Section Parcours -->
+    <section id="parcours" class="journey">
+        <div class="container">
+            <h2 class="section-title">Mon parcours</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>2024 - Aujourd'hui</h3>
+                        <h4>Étudiant Cybersécurité</h4>
+                        <p>IPNET INSTITUTE OF TECHNOLOGY - TOGO</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>2021 - 2024</h3>
+                        <h4>Baccalauréat Scientifique — Série D</h4>
+                        <p>Lycée privé VIC</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Certifications</h3>
+                        <h4>Certifications professionnelles</h4>
+                        <p>Cisco Networking Academy</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="apropos" class="about">
+        <div class="container">
+            <h2 class="section-title">À propos de moi</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p><strong>Je suis FOEVI Sassou Florent</strong>, étudiant en cybersécurité, basé au Togo. Passionné par les technologies innovantes, j'allie apprentissage technique et rigueur sécuritaire pour concevoir des applications web robustes, performantes et protégées contre les menaces actuelles.</p>
+                    <p>Fort d'une double compétence en développement et en sécurité informatique, je m'assure que chaque projet que je réalise respecte les meilleures pratiques en matière de protection des données et de résilience face aux cyberattaques. Mon approche combine créativité, fiabilité et une veille technologique constante.</p>
+                    <p>Mon objectif est de vous offrir des solutions digitales sur mesure, alliant expérience utilisateur fluide, esthétique moderne et sécurité renforcée. Que ce soit pour un site vitrine, une application complexe ou un audit de sécurité, je m'engage à livrer un travail de qualité dans les délais impartis.</p>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class="fas fa-user"></i>
+                            <span><strong>Nom :</strong> FOEVI Sassou Florent</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span><strong>Localisation :</strong> Lomé, Togo</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span><strong>Spécialité :</strong> Cybersécurité</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>6</h3>
+                        <p>Projets réalisés</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>0</h3>
+                        <p>Années d'expérience</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>100%</h3>
+                        <p>Satisfaction</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Secured</h3>
+                        <p>Sécurité intégrée</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Certifications -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title">Mes Certifications</h2>
+            <div class="certifications-grid">
+                <div class="certification-card">
+                    <div class="certification-image">
+                        <img src="Endpoint Security.png" alt="Certification Endpoint Security">
+                    </div>
+                    <div class="certification-info">
+                        <h3>Endpoint Security</h3>
+                        <p>15 MAY 2025</p>
+                        <span class="cert-badge">Reconnaissance internationale</span>
+                    </div>
+                </div>
+                <div class="certification-card">
+                    <div class="certification-image">
+                        <img src="Introduction à la cybersécurité.png" alt="Certification Introduction à la cybersécurité">
+                    </div>
+                    <div class="certification-info">
+                        <h3>Introduction à la cybersécurité</h3>
+                        <p>22 APR 2025</p>
+                        <span class="cert-badge">Cloud Security</span>
+                    </div>
+                </div>
+                <div class="certification-card">
+                    <div class="certification-image">
+                        <img src="JavaScript Essentials 1.png" alt="Certification JavaScript Essentials 1">
+                    </div>
+                    <div class="certification-info">
+                        <h3>JavaScript Essentials 1</h3>
+                        <p>23 MAY 2025</p>
+                        <span class="cert-badge">Frontend Expert</span>
+                    </div>
+                </div>
+                <div class="certification-card">
+                    <div class="certification-image">
+                        <img src="Networking Basics.png" alt="Certification Networking Basics">
+                    </div>
+                    <div class="certification-info">
+                        <h3>Networking Basics</h3>
+                        <p>09 MAY 2025</p>
+                        <span class="cert-badge">Top 10 Security</span>
+                    </div>
+                </div>
+                <div class="certification-card">
+                    <div class="certification-image">
+                        <img src="Python Essentials 1.png" alt="Certification Python Essentials 1">
+                    </div>
+                    <div class="certification-info">
+                        <h3>Python Essentials 1</h3>
+                        <p>23 MAY 2025</p>
+                        <span class="cert-badge">ES6+ Expert</span>
+                    </div>
+                </div>
+                <div class="certification-card">
+                    <div class="certification-image">
+                        <img src="Les bases du matériel informatique.png" alt="Certification Les bases du matériel informatique">
+                    </div>
+                    <div class="certification-info">
+                        <h3>Les bases du matériel informatique</h3>
+                        <p>17 APR 2025</p>
+                        <span class="cert-badge">Automatisation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="skills">
+        <div class="container">
+            <h2 class="section-title">Mes compétences</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-cloud"></i>
+                    <h3>Google Workspace</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-file-alt"></i>
+                    <h3>Microsoft Office</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="90%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Visual Studio</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-code-branch"></i>
+                    <h3>IntelliJ IDEA</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="75%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-terminal"></i>
+                    <h3>CodeBlocks</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="70%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-apple"></i>
+                    <h3>Xcode</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="65%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-visual-studio"></i>
+                    <h3>VS Code</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="95%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-edit"></i>
+                    <h3>Sublime Text</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database"></i>
+                    <h3>DB Browser (SQLite)</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="75%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="90%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-python"></i>
+                    <h3>Python</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="88%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-network-wired"></i>
+                    <h3>Cisco Packet Tracer</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-project-diagram"></i>
+                    <h3>GNS3</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="80%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-terminal"></i>
+                    <h3>PuTTY</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="90%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-desktop"></i>
+                    <h3>VMware</h3>
+                    <div class="skill-bar"><div class="skill-progress" data-width="85%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets" class="projects">
+        <div class="container">
+            <h2 class="section-title">Mes projets</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Surveillance du réseau avec SolarWinds NPM</h3>
+                        <p><strong>28/10/2024 - 06/06/2025</strong><br>Mise en place d'une supervision réseau complète avec SolarWinds Network Performance Monitor.</p>
+                        <div class="project-tech">
+                            <span>SolarWinds</span><span>SNMP</span><span>Network Monitoring</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Mise en place d'un portail captif avec PFSENSE</h3>
+                        <p><strong>03/11/2025 - 01/06/2026</strong><br>Authentification et contrôle d'accès Wi-Fi via portail captif sur PFSense.</p>
+                        <div class="project-tech">
+                            <span>PFSense</span><span>FreeRADIUS</span><span>Captive Portal</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Infrastructures Active Directory</h3>
+                        <p><strong>08/12/2025 - 09/01/2026</strong><br>Déploiement et gestion d'un annuaire Active Directory (utilisateurs, groupes, GPO).</p>
+                        <div class="project-tech">
+                            <span>Windows Server</span><span>Active Directory</span><span>GPO</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Conception d'une solution de détection d'incendie</h3>
+                        <p><strong>05/01/2026 - 24/04/2026</strong><br>Étude et déploiement d'un système de détection incendie dans une banque (siège).</p>
+                        <div class="project-tech">
+                            <span>IoT</span><span>Capteurs</span><span>Sécurité incendie</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Liaison WAN / Wi-Fi pour relier deux sites d'entreprise</h3>
+                        <p><strong>16/06/2025 - 16/10/2025</strong><br>Interconnexion sécurisée de deux sites via liaison Wi-Fi haut débit.</p>
+                        <div class="project-tech">
+                            <span>Réseaux</span><span>Wi-Fi</span><span>VPN</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Conception d'une solution de vidéosurveillance</h3>
+                        <p><strong>02/02/2026 - 29/05/2026</strong><br>Déploiement de caméras IP et enregistrement pour une banque (siège, agences, GAB).</p>
+                        <div class="project-tech">
+                            <span>Vidéosurveillance</span><span>Caméras IP</span><span>NVR</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Me contacter</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Discutons de votre projet</h3>
+                    <p>N'hésitez pas à me contacter pour toute question, collaboration ou audit de sécurité. Je serai ravi de vous aider à concrétiser vos idées en toute sécurité.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+22896987596" class="contact-link">+228 96987596</a>
+                            <!-- [FIX #9] rel="noopener noreferrer" ajouté sur tous les target="_blank" -->
+                            <a href="sms:+22896987596" class="contact-link contact-link--icon" title="Envoyer un SMS">
+                                <i class="fas fa-comment"></i>
+                            </a>
+                            <a href="https://wa.me/22896987596" target="_blank" rel="noopener noreferrer" class="contact-link contact-link--icon" title="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:foeviflorent@gmail.com" class="contact-link">foeviflorent@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <a href="https://github.com/FOEVI" target="_blank" rel="noopener noreferrer" class="contact-link">FOEVI</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <a href="https://www.linkedin.com/in/florent-foevi-1063763aa/" target="_blank" rel="noopener noreferrer" class="contact-link">Florent FOEVI</a>
+                        </div>
+                    </div>
+                    <!-- [FIX #12] Style inline retiré → classe .cv-contact-btn dans style.css -->
+                    <div class="cv-download-contact">
+                        <a href="Cv-ff.pdf" download class="btn-primary">📄 Télécharger mon CV (PDF)</a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" novalidate>
+                    <input type="text"  id="name"    placeholder="Votre nom"   required autocomplete="name">
+                    <input type="email" id="email"   placeholder="Votre email" required autocomplete="email">
+                    <input type="text"  id="subject" placeholder="Sujet"       autocomplete="off">
+                    <textarea id="message" rows="5"  placeholder="Votre message" required></textarea>
+                    <button type="submit" class="btn-primary">Envoyer le message</button>
+                </form>
+            </div>
+
+            <!-- QR Code sécurisé -->
+            <!-- [FIX #8] Le QR code pointe sur une URL fixe (votre site réel),
+                 pas sur window.location dynamique qui pouvait être forgé. -->
+            <div class="qr-section">
+                <p class="qr-label"><strong>📱 Scannez ce QR code</strong><br>pour me contacter rapidement (appel, SMS, WhatsApp, email…)</p>
+                <div class="qr-wrapper">
+                    <img id="qr-image" src="" alt="QR Code de contact" width="150" height="150">
+                </div>
+                <p class="qr-hint">Le QR code ouvre une fenêtre de sélection de contact sur votre mobile.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>FOEVI<span>Sassou Florent</span></h3>
+                    <p>Étudiant en Cybersécurité | Développement sécurisé & Réseaux</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://github.com/FOEVI" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/florent-foevi-1063763aa/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FOEVI Sassou Florent - Étudiant Cybersécurité. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+    (function () {
+        'use strict';
+
+        /* ── QR Code ─────────────────────────────────────────────────
+           [FIX #8] URL fixe : on n'encode plus window.location (forgeable).
+           Remplacez la valeur de CONTACT_URL par votre vrai domaine.
+        ─────────────────────────────────────────────────────────── */
+        var CONTACT_URL = 'https://foevi.github.io/?contact=qr'; // ← mettre votre vrai domaine ici
+        var qrImg = document.getElementById('qr-image');
+        if (qrImg) {
+            qrImg.src = 'https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=' + encodeURIComponent(CONTACT_URL);
+        }
+
+        /* ── Modale de contact QR ──────────────────────────────────── */
+        if (window.location.search.includes('contact=qr')) {
+            var modal = document.createElement('div');
+            modal.id = 'contactModal';
+            modal.className = 'qr-modal';
+
+            var inner = document.createElement('div');
+            inner.className = 'qr-modal__content';
+
+            
+            inner.innerHTML = [
+                '<h3>Me contacter</h3>',
+                '<p>Choisissez votre moyen préféré :</p>',
+                '<div class="qr-modal__links">',
+                '  <a href="tel:+22896987596" class="qr-modal__btn">📞 Appeler</a>',
+                '  <a href="sms:+22896987596" class="qr-modal__btn">✉️ SMS</a>',
+                '  <a href="https://wa.me/22896987596" target="_blank" rel="noopener noreferrer" class="qr-modal__btn">💬 WhatsApp</a>',
+                '  <a href="mailto:foeviflorent@gmail.com" class="qr-modal__btn">📧 Email</a>',
+                '  <a href="https://github.com/FOEVI" target="_blank" rel="noopener noreferrer" class="qr-modal__btn">🐙 GitHub</a>',
+                '  <a href="https://www.linkedin.com/in/florent-foevi-1063763aa/" target="_blank" rel="noopener noreferrer" class="qr-modal__btn">🔗 LinkedIn</a>',
+                '</div>',
+                '<button id="closeModalBtn" class="qr-modal__close">Fermer</button>'
+            ].join('');
+
+            modal.appendChild(inner);
+            document.body.appendChild(modal);
+
+            document.getElementById('closeModalBtn').addEventListener('click', function () {
+                modal.remove();
+                window.history.replaceState({}, document.title, window.location.pathname);
+            });
+
+            // Fermer aussi en cliquant sur le fond
+            modal.addEventListener('click', function (e) {
+                if (e.target === modal) {
+                    modal.remove();
+                    window.history.replaceState({}, document.title, window.location.pathname);
+                }
+            });
+        }
+    })();
+    </script>
+</body>
+</html>
